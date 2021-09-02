@@ -2,7 +2,7 @@
 <details>
 <summary> 이미지보기 </summary>
 <div markdown="1">
-     <img src="https://user-images.githubusercontent.com/79621675/131665034-0719e962-1d09-4165-bc81-9e3bf402f3bd.png" width=850px/>
+     <img src="https://user-images.githubusercontent.com/79621675/131846830-b8e46ebd-edfe-481d-b86d-c596731fb98d.jpg" width=850px/>
 </div>
 </details>
 
